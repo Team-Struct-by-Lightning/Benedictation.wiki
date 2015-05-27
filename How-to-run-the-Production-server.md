@@ -11,7 +11,7 @@ kill -9 (the process that was on that port)
 python tornado_server.py &  
 
 To reset all assets:  
-rake assets:clobber  
-rake assets:precompile  
+rvmsudo rake assets:clobber  
+rvmsudo rake assets:precompile  
 
 
